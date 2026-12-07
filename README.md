@@ -8,9 +8,13 @@ A fast, private expense tracker built as a single HTML file. It runs in any mode
 - **Credits.** Log money you receive with the **Log Credit** button. Credits are tracked separately and never count as spending.
 - **Two currencies.** Each entry is saved as USD or INR. A switch at the top picks which currency you are viewing. There is no conversion between them.
 - **Backdating.** Pick any past date when logging. It defaults to today.
+- **Month browser.** In History, jump to any month (or all time) with the arrows or the month picker, and combine it with category filters and search. A summary card shows spent, credited and net for what you are looking at.
+- **Tap-through from Insights.** Tap a category bar (or the Credited tile) to see exactly those transactions for that month.
+- **Edit anything.** Tap a transaction to change its amount, category, note, date or currency, with undo.
+- **Quick add and recurring.** Save rent, subscriptions and other regulars as one-tap buttons on the Log screen. Items set to repeat are added automatically on their day each month.
 - **Insights.** Total spent, credited and net for the month, change versus last month, daily average, largest expense, projected month-end, spending by category, a daily chart, and a 6-month trend. Optional monthly budgets for each currency.
 - **History.** Search notes and amounts, filter by category or credits, and delete entries (with undo).
-- **Export and backup.** Export everything as CSV or JSON, and restore from a JSON backup.
+- **Export by month.** Export any month, category or currency as CSV, JSON, or a plain-text summary, and restore from a JSON backup.
 - **Optional cloud sync.** Keep multiple devices in step using a private GitHub repository.
 
 ## Using it
